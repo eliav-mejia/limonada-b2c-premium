@@ -1,7 +1,7 @@
 /* Capa 2 · estructura: base, cabecera, secciones, rejillas y pie (Tailwind @apply) */
 @layer base {
   html { @apply scroll-smooth; }
-  body { @apply bg-crema text-tinta font-sans text-[16px] leading-relaxed antialiased; }
+  body { @apply transition-colors duration-700 ease-sastre bg-crema text-tinta font-sans text-[16px] leading-relaxed antialiased; }
   h1, h2, h3 { @apply font-display font-medium tracking-tight text-balance; }
   h1 { @apply text-4xl leading-[1.05] sm:text-5xl lg:text-6xl; }
   h1 em, .titulo-seccion em { @apply italic text-terracota-profundo; }
@@ -23,6 +23,11 @@
   .menu { @apply hidden md:flex items-center gap-6 text-sm; }
   .menu a { @apply text-tinta no-underline hover:text-terracota-profundo transition-colors; }
   .menu a.menu__cta { @apply rounded-full bg-terracota-profundo text-crema px-4 py-2 hover:bg-tinta hover:text-crema; }
+  /* selector de temporada (paleta) */
+  .temporadas { @apply flex items-center gap-1 rounded-full border border-arena p-0.5; }
+  .temporadas button { @apply grid size-8 place-items-center rounded-full border-0 bg-transparent text-base leading-none cursor-pointer
+                              opacity-60 grayscale-[40%] transition duration-300 ease-sastre hover:opacity-100 hover:grayscale-0; }
+  .temporadas button[aria-pressed="true"] { @apply bg-arena opacity-100 grayscale-0 ring-1 ring-terracota; }
   .menu.abierto { @apply absolute inset-x-0 top-full flex flex-col items-start gap-4 bg-crema px-4 py-6 border-b border-arena; }
 
   /* secciones */

@@ -29,3 +29,44 @@
 
   --ease-sastre: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
+
+/* Paletas por temporada (src/temporada.ts pone html[data-temporada]). Mismos nombres de token = mismos papeles:
+ * crema fondo · arena superficie · terracota-* acentos · taupe/lana bordes · tinta texto. 🍂 otoño = paleta original.
+ *
+ * | Temporada    | tinta/crema | profundo/crema | profundo/arena |
+ * |--------------|-------------|----------------|----------------|
+ * | 🌸 primavera | 13.9:1      | 6.8:1          | 5.6:1          |
+ * | ☀️ verano    | 13.8:1      | 6.2:1          | 5.2:1          |
+ * | 🍂 otoño     | 13.2:1      | 6.0:1          | 4.8:1          |
+ * | ❄️ invierno  | 14.1:1      | 8.0:1          | 6.7:1          |
+ */
+html[data-temporada="primavera"] {   /* rosa peonía + salvia */
+  --color-crema: #F4EEEC;
+  --color-arena: #EBD5D6;
+  --color-terracota-claro: #D99AA5;
+  --color-terracota: #B45A6E;
+  --color-terracota-profundo: #8A3549;
+  --color-taupe: #A3B09A;
+  --color-lana: #7F8C77;
+  --color-tinta: #2A1F22;
+}
+html[data-temporada="verano"] {      /* limón + agua de laguna */
+  --color-crema: #F7F2E2;
+  --color-arena: #EEDFAE;
+  --color-terracota-claro: #E3B54A;
+  --color-terracota: #297F78;
+  --color-terracota-profundo: #1C6460;
+  --color-taupe: #B5A783;
+  --color-lana: #8A8265;
+  --color-tinta: #1D2624;
+}
+html[data-temporada="invierno"] {    /* azul pizarra + gris nieve */
+  --color-crema: #EEF1F4;
+  --color-arena: #D8DFE7;
+  --color-terracota-claro: #9CB2CB;
+  --color-terracota: #4D6F96;
+  --color-terracota-profundo: #2D4A6E;
+  --color-taupe: #9AA1AB;
+  --color-lana: #78808C;
+  --color-tinta: #1B222B;
+}

@@ -120,7 +120,8 @@ def head(p, titulo, desc, ruta, extra=""):
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="{p}css/sitio.css" />{extra}
+  <link rel="stylesheet" href="{p}css/sitio.css" />
+  <script src="{p}js/temporada.js"></script>{extra}
 </head>
 """
 
@@ -136,6 +137,12 @@ def cabecera(p, marca=""):
       <a href="{p}marcas/esenciales/">Esenciales</a>
       <a href="{p}membresia/">Club</a>
       <a href="{p}ayuda/">Ayuda</a>
+      <span class="temporadas" role="group" aria-label="Paleta de temporada">
+        <button type="button" data-temporada-boton="primavera" aria-pressed="false" aria-label="Primavera" title="Primavera">🌸</button>
+        <button type="button" data-temporada-boton="verano" aria-pressed="false" aria-label="Verano" title="Verano">☀️</button>
+        <button type="button" data-temporada-boton="otono" aria-pressed="false" aria-label="Otoño" title="Otoño">🍂</button>
+        <button type="button" data-temporada-boton="invierno" aria-pressed="false" aria-label="Invierno" title="Invierno">❄️</button>
+      </span>
       <a class="menu__cta" href="https://wa.me/{WA}" data-whatsapp="menu">Agendar cita</a>
     </nav>
   </header>

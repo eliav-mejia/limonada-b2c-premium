@@ -7,7 +7,7 @@
   "scripts": {
     "paginas": "python3 tools/paginas.py",
     "css": "tailwindcss -i src/styles/sitio.css -o css/sitio.css --minify",
-    "js": "esbuild src/main.ts --bundle --format=iife --target=es2020 --minify --outfile=js/main.js",
+    "js": "esbuild src/main.ts --bundle --format=iife --target=es2020 --minify --outfile=js/main.js && esbuild src/temporada-entrada.ts --bundle --format=iife --target=es2020 --minify --outfile=js/temporada.js",
     "build": "python3 tools/paginas.py && tsc --noEmit && npm run css && npm run js",
     "dev": "python3 -m http.server 8231",
     "test": "vitest run"
